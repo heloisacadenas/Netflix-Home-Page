@@ -1,6 +1,6 @@
 # Home page Netflix — Imersão Front-End com IA Alura 
 
-## 📌 Sobre o Projeto
+## Sobre o Projeto
 
 Este projeto foi desenvolvido durante a **Imersão Front-End com IA da Alura**, com o objetivo de recriar a interface da homepage da Netflix utilizando tecnologias web modernas e apoio de Inteligência Artificial.
 
@@ -8,7 +8,7 @@ A proposta principal foi aprender na prática como construir interfaces atrativa
 
 ---
 
-## 📷 Preview
+## Preview
 
 ![Home](./home.png)
 ![Carrossel](./gerenciar.png)
@@ -16,7 +16,7 @@ A proposta principal foi aprender na prática como construir interfaces atrativa
 
 ---
 
-## 🧠 O que eu aprendi
+## O que eu aprendi
 
 * Estruturação de páginas com HTML semântico
 * Estilização moderna com CSS
@@ -27,7 +27,7 @@ A proposta principal foi aprender na prática como construir interfaces atrativa
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * HTML5
 * CSS3
@@ -38,7 +38,7 @@ A proposta principal foi aprender na prática como construir interfaces atrativa
 
 ---
 
-## 🤖 Uso de Inteligência Artificial
+## Uso de Inteligência Artificial
 
 Durante o desenvolvimento, utilizei o **GitHub Copilot** para:
 
@@ -51,7 +51,7 @@ Durante o desenvolvimento, utilizei o **GitHub Copilot** para:
 
 ---
 
-## 🎯 Funcionalidades
+## Funcionalidades
 
 * Layout inspirado na Netflix
 * Perfis para cada usuário
@@ -62,6 +62,8 @@ Durante o desenvolvimento, utilizei o **GitHub Copilot** para:
 * Design responsivo
 
 ---
+
+💻 Feito por Heloisa Cadenas & Alura
 
 
 Este projeto é apenas para fins educacionais e não possui vínculo com a Netflix
