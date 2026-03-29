@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <header>
+        <h1>Netflix</h1>
+        <button id="theme-toggle" aria-label="Alternar modo">🌙</button>
+    </header>
+
+    <main>
+        <section aria-labelledby="perfil-title">
+            <h2 id="perfil-title">Quem está assistindo?</h2>
+            <ol class="profiles" role="list">
+                <li class="profile" role="listitem">
+                    <img src="./assets/perfil-1.jpg" alt="Perfil 1" aria-label="Selecionar perfil 1">
+                    <span>Ana</span>
+                </li>
+                <li class="profile" role="listitem">
+                    <img src="./assets/perfil-2.jpg" alt="Perfil 2" aria-label="Selecionar perfil 2">
+                    <span>Lucas</span>
+                </li>
+                <li class="profile" role="listitem">
+                    <img src="./assets/perfil-3.jpg" alt="Perfil 3" aria-label="Selecionar perfil 3">
+                    <span>Mariana</span>
+                </li>
+                <li class="profile" role="listitem">
+                    <img src="./assets/perfil-4.jpg" alt="Perfil 4" aria-label="Selecionar perfil 4">
+                    <span>Pedro</span>
+                </li>
+                <li class="profile" role="listitem">
+                    <img src="./assets/perfil-5.jpg" alt="Perfil 5" aria-label="Selecionar perfil 5">
+                    <span>Juliana</span>
+                </li>
+                <li class="profile" role="listitem">
+                    <img src="./assets/perfil-6.jpg" alt="Perfil 6" aria-label="Selecionar perfil 6">
+                    <span>Rafael</span>
+                </li>
+            </ol>
+            <button id="manage-profiles" class="btn-manage" type="button">Gerenciar Perfis</button>
+        </section>
+
+        <section id="catalogo-section" class="hidden" aria-labelledby="catalogo-title">
+            <button id="back-to-profiles" type="button" class="btn-back">← Voltar aos Perfis</button>
+            <h2 id="catalogo-title">Catálogo</h2>
+            <div class="catalogo-grid">
+                <div class="catalogo-item" data-title="Filme 1">
+                    <img src="./assets/filme-1.jpg" alt="Filme 1">
+                    <span>Título do Filme 1</span>
+                </div>
+                <div class="catalogo-item" data-title="Filme 2">
+                    <img src="./assets/filme-2.jpg" alt="Filme 2">
+                    <span>Título do Filme 2</span>
+                </div>
+                <div class="catalogo-item" data-title="Filme 3">
+                    <img src="./assets/filme-3.jpg" alt="Filme 3">
+                    <span>Título do Filme 3</span>
+                </div>
+                <div class="catalogo-item" data-title="Filme 4">
+                    <img src="./assets/filme-4.jpg" alt="Filme 4">
+                    <span>Título do Filme 4</span>
+                </div>
+                <div class="catalogo-item" data-title="Filme 5">
+                    <img src="./assets/filme-5.jpg" alt="Filme 5">
+                    <span>Título do Filme 5</span>
+                </div>
+                <div class="catalogo-item" data-title="Filme 6">
+                    <img src="./assets/filme-6.jpg" alt="Filme 6">
+                    <span>Título do Filme 6</span>
+                </div>
+                <div class="catalogo-item" data-title="Série 1">
+                    <img src="./assets/serie-1.jpg" alt="Série 1">
+                    <span>Título da Série 1</span>
+                </div>
+                <div class="catalogo-item" data-title="Série 2">
+                    <img src="./assets/serie-2.jpg" alt="Série 2">
+                    <span>Título da Série 2</span>
+                </div>
+                <div class="catalogo-item" data-title="Série 3">
+                    <img src="./assets/serie-3.jpg" alt="Série 3">
+                    <span>Título da Série 3</span>
+                </div>
+                <div class="catalogo-item" data-title="Série 4">
+                    <img src="./assets/serie-4.jpg" alt="Série 4">
+                    <span>Título da Série 4</span>
+                </div>
+                <div class="catalogo-item" data-title="Série 5">
+                    <img src="./assets/serie-5.jpg" alt="Série 5">
+                    <span>Título da Série 5</span>
+                </div>
+                <div class="catalogo-item" data-title="Série 6">
+                    <img src="./assets/serie-6.jpg" alt="Série 6">
+                    <span>Título da Série 6</span>
+                </div>
+            </div>
+        </section>
+
+        <div id="profile-manager-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="manager-title" aria-hidden="true">
+            <div class="modal-content">
+                <h3 id="manager-title">Gerenciar Perfis</h3>
+                <p>Edite os nomes e exclua perfis conforme necessário.</p>
+                <ul id="manage-list" class="manage-list"></ul>
+                <div class="new-profile-row">
+                    <input id="new-profile-name" type="text" placeholder="Novo nome de perfil" aria-label="Nome de novo perfil">
+                    <button id="add-profile" type="button">Adicionar</button>
+                </div>
+                <button id="close-manager" type="button" class="btn-close">Fechar</button>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© Netflix 2026 | Suporte e Configurações de conta</p>
+    </footer>
+</body>
+<script src="script.js"></script>
+</html>
