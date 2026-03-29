@@ -1,11 +1,5 @@
 # Home page Netflix — Imersão Front-End com IA Alura 
 
-![Status](https://img.shields.io/badge/status-concluído-brightgreen)
-![Tech](https://img.shields.io/badge/stack-HTML%20%7C%20CSS%20%7C%20JS-blue)
-![IA](https://img.shields.io/badge/IA-GitHub%20Copilot-purple)
-
----
-
 ## 📌 Sobre o Projeto
 
 Este projeto foi desenvolvido durante a **Imersão Front-End com IA da Alura**, com o objetivo de recriar a interface da homepage da Netflix utilizando tecnologias web modernas e apoio de Inteligência Artificial.
@@ -16,9 +10,9 @@ A proposta principal foi aprender na prática como construir interfaces atrativa
 
 ## 📷 Preview
 
-![Home](./assets/images/home.png)
-![Carrossel](./assets/images/carrossel.png)
-![Responsivo](./assets/images/mobile.png)
+![Home](./home.png)
+![Carrossel](./gerenciar.png)
+![Responsivo](./catalogo.png)
 
 ---
 
